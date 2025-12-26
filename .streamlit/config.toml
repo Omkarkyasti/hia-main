@@ -1,0 +1,4 @@
+[server]
+maxUploadSize = 20
+SUPABASE_URL =https://amgdlgebaocjbhvebhkx.supabase.co
+SUPABASE_KEY =amgdlgebaocjbhvebhkx
